@@ -64,3 +64,9 @@ test_images/
 
 # Temp files
 temp/
+
+# Large files exceeding GitHub limits
+dist/AreYouLate-1.0/lib/javafx/lib/libjfxwebkit.dylib
+dist/AreYouLate-1.0/samples/citywalk.mp4
+samples/citywalk.mp4
+**/libjfxwebkit.dylib
