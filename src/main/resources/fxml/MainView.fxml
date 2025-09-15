@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.facefinder.MainController"
+            prefHeight="600.0" prefWidth="800.0">
+    <top>
+        <VBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <HBox spacing="10" alignment="CENTER">
+                <Button fx:id="selectVideoButton" text="选择视频" onAction="#handleSelectVideo"/>
+                <Button fx:id="selectReferenceImageButton" text="选择参考人脸图片" onAction="#handleSelectReferenceImage"/>
+                <Button fx:id="startProcessingButton" text="开始处理" onAction="#handleStartProcessing"/>
+            </HBox>
+            <ProgressBar fx:id="progressBar" progress="0.0" prefWidth="700.0"/>
+            <Label fx:id="statusLabel" text="准备就绪"/>
+        </VBox>
+    </top>
+    
+    <center>
+        <SplitPane dividerPositions="0.3" orientation="HORIZONTAL">
+            <VBox alignment="CENTER" spacing="10">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+                <Label text="参考人脸图片" style="-fx-font-weight: bold;"/>
+                <ImageView fx:id="referenceImageView" fitWidth="200" fitHeight="200" preserveRatio="true"/>
+                <ListView fx:id="resultListView" VBox.vgrow="ALWAYS"/>
+            </VBox>
+            <VBox alignment="CENTER">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+                <Label text="检测到的人脸帧" style="-fx-font-weight: bold;"/>
+                <ImageView fx:id="currentFrameView" fitWidth="400" fitHeight="400" preserveRatio="true" VBox.vgrow="ALWAYS"/>
+            </VBox>
+        </SplitPane>
+    </center>
+    
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="面部匹配查找器 V1.0"/>
+        </HBox>
+    </bottom>
+</BorderPane>

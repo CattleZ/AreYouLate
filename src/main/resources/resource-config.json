@@ -1,0 +1,6 @@
+{
+  "resources": [
+    {"pattern": "haarcascades/haarcascade_frontalface_alt2.xml"},
+    {"pattern": "logback.xml"}
+  ]
+}
