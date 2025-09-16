@@ -24,6 +24,11 @@ logs/
 hs_err_pid*
 replay_pid*
 
+# Project specific
+samples/
+libs/
+dist/
+
 # Maven
 target/
 pom.xml.tag
